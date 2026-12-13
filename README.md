@@ -1,6 +1,6 @@
 # ALN Foundation
 
-> *"Satu uluran, sejuta harapan."*
+> *"Satu uluran, sejuta harapan.Sederhana tapi berarti"*
 
 Repositori ini memuat kode sumber halaman web resmi **ALN Foundation**, sebuah inisiatif sosial yang berfokus pada empat pilar utama:
 1. **Pendidikan** — Akses belajar dan pendampingan pendidikan dasar.
