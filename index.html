@@ -201,6 +201,19 @@ footer{background:radial-gradient(circle at 15% 0,#132873 0,transparent 45%),lin
 @media print{nav,#gl,video,.lng,.vids,iframe{display:none!important}body{background:#fff!important;color:#000!important}}
 </style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="ALN Foundation"><meta name="mobile-web-app-capable" content="yes">
+<style>
+/* ===== Susunan pengurus: foto lebih besar, Pembina menonjol ===== */
+#tim .lead{grid-template-columns:repeat(5,minmax(0,1fr));max-width:74rem;gap:1.25rem;align-items:stretch}
+#tim .person{display:flex;flex-direction:column;align-items:center;padding:1.8rem .8rem 1.5rem;border-top:0}
+#tim .person::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,transparent,#e0a52c,transparent)}
+#tim .person .face{width:clamp(104px,10vw,140px);height:clamp(104px,10vw,140px);margin-bottom:1rem;object-fit:cover}
+#tim .person b{font-size:1.2rem;line-height:1.25}
+#tim .person p{margin:.3rem auto 0;font-size:1.02rem;font-weight:600;line-height:1.35}
+#tim .person:first-child{box-shadow:0 0 0 1px #c99a3566,0 28px 60px #0b1a4a22}
+#tim .person:first-child::before{height:5px}
+@media(max-width:1000px){#tim .lead{grid-template-columns:repeat(2,minmax(0,1fr))}#tim .person:first-child{grid-column:1/-1}#tim .person .face{width:128px;height:128px}}
+@media(max-width:380px){#tim .lead{gap:.8rem}#tim .person{padding-inline:.5rem}#tim .person p{font-size:.95rem}}
+</style>
 </head>
 <body>
 <svg class="defs" width="0" height="0" aria-hidden="true"><defs><linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="24" y2="24"><stop stop-color="#fff3c4"/><stop offset=".5" stop-color="#e9b949"/><stop offset="1" stop-color="#a97418"/></linearGradient></defs></svg>
