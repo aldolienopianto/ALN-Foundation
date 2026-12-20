@@ -1,0 +1,25 @@
+{
+ "name": "ALN Foundation",
+ "short_name": "ALN",
+ "description": "Satu uluran, sejuta harapan.",
+ "lang": "id",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#06102f",
+ "theme_color": "#06102f",
+ "icons": [
+  {
+   "src": "favicon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "logo-288.png",
+   "sizes": "288x288",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
